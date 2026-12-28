@@ -6,7 +6,7 @@ New customers send data out of whatever systems they run: a CRM export in Excel,
 
 ## Demo video
 
-[![Demo video: the problem, how the tool solves it, and every click end to end (4 min)](docs/demo.png)](docs/demo.mp4)
+https://github.com/harikesavb/data-onboarding-agent/blob/main/docs/demo.mp4
 
 4 minutes, with voice-over: the problem, how the tool solves it, the architecture, and every click from a new account to clean tables, including next month's schema change and quarantine. Click the picture to play.
 
