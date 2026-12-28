@@ -1,5 +1,0 @@
-node_modules/
-out/
-voice/models/
-public/capture/
-public/voice/*.wav

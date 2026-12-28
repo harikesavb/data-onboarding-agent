@@ -4,6 +4,12 @@ A tool for loading a new customer's data exports into a fixed schema, and keepin
 
 New customers send data out of whatever systems they run: a CRM export in Excel, a till system's CSV with amounts like `₹1,234.50`, an SAP extract in Latin-1 with headers like `KUNNR` and `ERDAT`. Someone has to work out which column is which, write the cleaning logic, check the result, and fix it again when the vendor renames a column next quarter. This project does that work with an LLM proposing the mappings and cleaning rules, dbt building the tables, and a person approving every mapping before it is used.
 
+## Demo video
+
+[![Demo video: the problem, how the tool solves it, and every click end to end (4 min)](docs/demo.png)](docs/demo.mp4)
+
+4 minutes, with voice-over: the problem, how the tool solves it, the architecture, and every click from a new account to clean tables, including next month's schema change and quarantine. Click the picture to play.
+
 ![Mapping review](docs/mapping.png)
 
 ## How it works
