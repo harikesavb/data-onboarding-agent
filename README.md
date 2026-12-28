@@ -135,3 +135,7 @@ Stack: Python 3.13, FastAPI, PydanticAI (OpenAI, Anthropic or Google models), Du
 - Connectors other than file upload (SFTP drop, S3 bucket, scheduled pulls).
 - A local model through Ollama, and a model comparison on a larger generated test set.
 - PII masking before anything is sent to a model.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

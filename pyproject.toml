@@ -2,6 +2,7 @@
 name = "data-onboarding-agent"
 version = "0.1.0"
 description = "AI agent that maps messy customer data exports to a clean target schema, with evals."
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "duckdb>=1.4",
