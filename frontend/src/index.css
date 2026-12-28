@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
+  --color-accent: #2c5bd4;
+  --color-accent-hover: #2450bd;
+  --color-line: #e3e4e8;
+  --color-line-strong: #cfd1d7;
+  --color-ink: #1b1d22;
+  --color-muted: #646873;
+  --color-faint: #8b8f99;
+  --color-panel: #f6f7f9;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-white text-ink antialiased;
+  font-size: 13px;
+  line-height: 1.45;
+}
+::selection { background: #d7e2fb; }
+
+/* Tables used across the app */
+table.grid-t { width: 100%; border-collapse: collapse; }
+table.grid-t th {
+  @apply text-left font-normal text-muted border-b border-line px-3 h-8 whitespace-nowrap bg-white;
+  font-size: 12px;
+}
+table.grid-t td { @apply border-b border-line px-3 py-[7px] align-top; }
+table.grid-t tbody tr:hover td { background: #fafafb; }
+table.grid-t td.num, table.grid-t th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.grid-t.sticky-head th { position: sticky; top: 0; z-index: 1; }
+
+select.field {
+  @apply h-7 rounded-[3px] border border-line-strong bg-white px-1.5 text-[13px] text-ink;
+}
+select.field:focus, input.field:focus, textarea.field:focus { outline: 2px solid #c5d4f6; outline-offset: 0; border-color: var(--color-accent); }
+input.field { @apply h-7 rounded-[3px] border border-line-strong bg-white px-2 text-[13px]; }
+
+.mono { font-family: var(--font-mono); font-size: 12px; }

@@ -1,0 +1,125 @@
+{
+  "crm_contacts.xlsx": {
+    "table": "customers",
+    "columns": {
+      "Contact ID": [
+        "customer_id"
+      ],
+      "Contact Name": [
+        "last_name",
+        "first_name"
+      ],
+      "E-mail Address": [
+        "email"
+      ],
+      "Mobile No.": [
+        "phone"
+      ],
+      "Town": [
+        "city"
+      ],
+      "Nation": [
+        "country"
+      ],
+      "Created On": [
+        "signup_date"
+      ],
+      "Owner": [],
+      "Notes": []
+    }
+  },
+  "pos_export.csv": {
+    "table": "orders",
+    "columns": {
+      "Bill No": [
+        "order_id"
+      ],
+      "Cust Ref": [
+        "customer_id"
+      ],
+      "Txn Date": [
+        "order_date"
+      ],
+      "Amt (INR)": [
+        "amount",
+        "currency"
+      ],
+      "Sts": [
+        "status"
+      ],
+      "Till": [],
+      "Cashier": []
+    }
+  },
+  "webshop_orders.csv": {
+    "table": "orders",
+    "columns": {
+      "orderNumber": [
+        "order_id"
+      ],
+      "buyerId": [
+        "customer_id"
+      ],
+      "placedAt": [
+        "order_date"
+      ],
+      "totalCents": [
+        "amount"
+      ],
+      "currencyCode": [
+        "currency"
+      ],
+      "state": [
+        "status"
+      ],
+      "utm_source": [],
+      "giftWrap": []
+    }
+  },
+  "legacy_customers.csv": {
+    "table": "customers",
+    "columns": {
+      "KUNNR": [
+        "customer_id"
+      ],
+      "VORNAME": [
+        "first_name"
+      ],
+      "NACHNAME": [
+        "last_name"
+      ],
+      "EMAIL_ADR": [
+        "email"
+      ],
+      "TELF1": [
+        "phone"
+      ],
+      "ORT": [
+        "city"
+      ],
+      "LAND1": [
+        "country"
+      ],
+      "ERDAT": [
+        "signup_date"
+      ],
+      "SPERR": [],
+      "KTOKD": []
+    }
+  },
+  "_expected": {
+    "orders": 700,
+    "customers": 200,
+    "orders_total_by_currency": {
+      "EUR": 186541.99,
+      "INR": 5239665.78,
+      "USD": 397031.37
+    },
+    "orders_by_status": {
+      "cancelled": 83,
+      "paid": 491,
+      "pending": 63,
+      "refunded": 63
+    }
+  }
+}
