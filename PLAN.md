@@ -23,7 +23,6 @@ v2 rebuild (2026-12-28):
 
 ## Needs the owner
 - [ ] Deploy and add the live link
-- [ ] Record a 2-3 minute demo video
 
 ## Next
 - [ ] Login and roles (the acting user is a plain header today)

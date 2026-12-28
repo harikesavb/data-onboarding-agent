@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/917e29ed-0fff-4072-b007-4ff0211e3bf0
 
 
 
-4 minutes, with voice-over: the problem, how the tool solves it, the architecture, and every click from a new account to clean tables, including next month's schema change and quarantine. Click the picture to play.
+4 minutes, with voice-over: the problem, how the tool solves it, the architecture, and every click from a new account to clean tables, including next month's schema change and quarantine.
 
 ![Mapping review](docs/mapping.png)
 
